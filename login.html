@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="header/header.css">
+    <link rel="stylesheet" type="text/css" href="header.css">
+</head>
+
+<body>
+    <div id="topo"></div>
+    <main class="contato">
+        <h1>Entrar</h1>
+        <form>
+            <label>Usuário:</label>
+            <input type="text" name="usuario">
+            <label>Senha:</label>
+            <input type="password" name="senha">
+            <div class="">
+                <button type="submit">Enviar</button>
+                <p><a href="#">Esqueci a senha</a></p>
+            </div>
+        </form>
+    </main>
+    <div id="footer"></div>
+</body>
+<script>
+    fetch("header/header.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("topo").innerHTML = data;
+        });
+    fetch("footer/footer.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+</script>
+
+
+</html>
